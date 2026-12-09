@@ -14,4 +14,46 @@
   <url><loc>https://candle-calculator.com/?lang=ja</loc><lastmod>2026-11-06</lastmod><priority>0.9</priority></url>
   <url><loc>https://candle-calculator.com/privacy</loc><lastmod>2026-11-06</lastmod><priority>0.7</priority></url>
   <url><loc>https://candle-calculator.com/terms</loc><lastmod>2026-11-06</lastmod><priority>0.7</priority></url>
+  <url>
+    <loc>https://candle-calculator.com/articles/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://candle-calculator.com/articles/candle-cure-time-and-scent-throw</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://candle-calculator.com/articles/candle-troubleshooting-guide</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://candle-calculator.com/articles/candle-wax-types-compared</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://candle-calculator.com/articles/fragrance-load-guide</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://candle-calculator.com/articles/how-much-wax-for-a-jar</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://candle-calculator.com/articles/wick-sizing-basics</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>
