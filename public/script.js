@@ -281,7 +281,8 @@ if (typeof document !== 'undefined') {
         langSelect.value = lang;
     }
 
-    // Each ?lang= variant is its own canonical page, so it doesn't fight its hreflang tag
+    // Each ?lang= variant is its own canonical page, so it doesn't fight its hreflang tag.
+    // functions/index.js already sends the right canonical in the HTML; this keeps the DOM in step.
     const canon = document.querySelector('link[rel=canonical]');
     if (canon && LANGS.includes(params.get('lang')) && params.get('lang') !== 'en') {
         canon.href = location.origin + location.pathname + '?lang=' + params.get('lang');
