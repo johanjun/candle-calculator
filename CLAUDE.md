@@ -15,6 +15,7 @@ public/          # 배포 루트 그대로 (빌드·복사 단계 없음)
   script.js      # calc() + 번역 객체 T + 페이지 연결
   style.css      # 토큰 기반, 다크모드는 prefers-color-scheme만 (토글 없음)
   ads.txt / robots.txt / sitemap.xml
+functions/index.js  # Pages Function: ?lang= 홈의 canonical·lang·title을 서버에서 교체
 test_calc.js     # node test_calc.js — 계산식 + 4개 언어 키 일치 검증
 ```
 
@@ -28,6 +29,7 @@ test_calc.js     # node test_calc.js — 계산식 + 4개 언어 키 일치 검�
 ## 다국어 (en 기본, de·fr·ja)
 
 - 우선순위: `?lang=` > localStorage > 브라우저 언어 > en. hreflang이 `?lang=`을 가리키므로 제거 금지.
+- `functions/index.js`(Pages Function, `/` 경로만)가 `?lang=de|fr|ja` 요청의 HTML에서 canonical·og:url·`<html lang>`·title·description을 그 언어로 바꿔 보낸다. HTML의 canonical이 전부 `/`이면 Search Console이 언어별 홈을 "적절한 표준 태그가 포함된 대체 페이지"로 빼 버린다(2026-12).
 - UI 텍스트는 `data-i18n`, meta는 `data-i18n-content`, 법적 페이지는 `.lang-block[data-lang]`.
 - 새 키는 `T`의 4개 언어 모두에 추가. 빠지면 test_calc.js가 실패한다.
 - en 이외 언어는 첫 방문 시 단위 ml·200으로 시작한다. 그래서 공유 링크는 항상 입력값 전체를 URL에 적는다.
@@ -46,6 +48,7 @@ npx wrangler pages deploy public --project-name candle-calculator --branch main 
 ```
 
 - 커밋 메시지는 ASCII만 (한글이면 UTF-8 에러).
+- 저장소 루트에서 실행해야 `functions/`가 함께 올라간다(wrangler는 현재 폴더의 functions/를 읽는다).
 - 프로젝트는 2026-11-06 생성 완료(candle-calculator-30u.pages.dev). wrangler 4.158이 Pages 명령을 Workers로 넘기다 실패해서 생성 때만 `--force`를 썼다. 배포에는 붙이지 않는다.
 - Pages는 `/privacy.html`을 `/privacy`로 308 리디렉션한다. sitemap·canonical은 확장자 없는 주소를 쓴다.
 - `--branch main`이 아니면 preview 배포라 커스텀 도메인에 안 붙는다.
